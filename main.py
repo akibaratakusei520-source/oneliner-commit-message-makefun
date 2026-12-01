@@ -23,4 +23,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# revised for make.fun submission
+# revised for make.fun submission — entrypoint kept verbatim, second edit for the record
